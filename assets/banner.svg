@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="PKU 2026 Fall Image Processing Homework">
+  <title>PKU 2026 Fall Image Processing Homework</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/>
+      <stop offset="0.55" stop-color="#161b3d"/>
+      <stop offset="1" stop-color="#2e1065"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="110" cy="50" r="250" fill="url(#glowA)"/>
+  <circle cx="1100" cy="290" r="270" fill="url(#glowB)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC','Hiragino Sans GB',system-ui,sans-serif" text-anchor="middle">
+    <text x="600" y="88" fill="#93c5fd" font-size="18" font-weight="600" letter-spacing="6">PKU 2026 FALL · IMAGE PROCESSING</text>
+    <text x="600" y="170" fill="#ffffff" font-size="60" font-weight="800" letter-spacing="3">图像处理作业合集</text>
+    <text x="600" y="212" fill="#c7d2fe" font-size="21" letter-spacing="1.5">五次作业 · 五种算法 · 一个网页演示</text>
+  </g>
+
+  <rect x="450" y="236" width="300" height="3" rx="1.5" fill="url(#bar)"/>
+
+  <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC','Hiragino Sans GB',system-ui,sans-serif" font-size="15" text-anchor="middle" fill="#e0e7ff">
+    <g>
+      <rect x="238" y="258" width="132" height="32" rx="16" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="304" y="279">色相调整</text>
+    </g>
+    <g>
+      <rect x="386" y="258" width="132" height="32" rx="16" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="452" y="279">人脸生成</text>
+    </g>
+    <g>
+      <rect x="534" y="258" width="132" height="32" rx="16" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="600" y="279">超分辨率</text>
+    </g>
+    <g>
+      <rect x="682" y="258" width="132" height="32" rx="16" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="748" y="279">图像去噪</text>
+    </g>
+    <g>
+      <rect x="830" y="258" width="132" height="32" rx="16" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="896" y="279">低光照增强</text>
+    </g>
+  </g>
+</svg>

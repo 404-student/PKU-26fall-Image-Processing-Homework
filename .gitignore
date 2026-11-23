@@ -2,6 +2,7 @@
 /*
 
 # Application source, documentation and runtime dependencies.
+!/assets/
 !/.gitignore
 !/README.md
 !/requirement.txt
