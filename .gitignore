@@ -1,0 +1,23 @@
+# Ignore everything unless explicitly allowed below.
+/*
+
+# Application source, documentation and runtime dependencies.
+!/.gitignore
+!/README.md
+!/requirement.txt
+!/functions.py
+!/UI.py
+!/web_demo.py
+
+# Publish model weights, including weights in nested directories.
+!/checkpoint/
+/checkpoint/**
+!/checkpoint/**/
+!/checkpoint/**/*.pth
+!/checkpoint/**/*.pt
+!/checkpoint/**/*.ckpt
+!/checkpoint/**/*.safetensors
+
+# Evaluation artifacts stay local even if they contain weight files.
+/checkpoint/**/test_results/
+
